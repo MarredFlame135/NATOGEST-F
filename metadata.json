@@ -1,0 +1,6 @@
+{
+  "name": "NATOGEST 2.0",
+  "description": "Software AgTech profesional para la gestión ganadera multi-especie con control de inventario, salud, reproducción, producción y lector OCR de aretes.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
